@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Fortuné Amou, étudiant en génie informatique, passionné de robotique et d'innovation industrielle.">
+  <title>Fortuné Amou | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #edf2f7;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263449;
+    }
+
+    .logo {
+      color: #55d6be;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav { display: flex; gap: 22px; }
+
+    nav a {
+      color: #d5deea;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover { color: #55d6be; }
+
+    .hero {
+      min-height: 75vh;
+      padding: 100px 10%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .tag {
+      color: #55d6be;
+      letter-spacing: 2px;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 70px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    h1 span { color: #55d6be; }
+
+    .hero p {
+      max-width: 650px;
+      color: #a9b7c9;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 12px 24px;
+      background: #55d6be;
+      color: #0b1120;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      width: fit-content;
+    }
+
+    section { padding: 75px 10%; }
+
+    .section-title {
+      font-size: 30px;
+      margin-bottom: 30px;
+    }
+
+    .section-title span { color: #55d6be; }
+
+    .about, .project, .skill {
+      background: #131e30;
+      border: 1px solid #263449;
+      border-radius: 12px;
+      padding: 25px;
+    }
+
+    .about p, .project p { color: #a9b7c9; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .skill h3, .project h3 {
+      color: #55d6be;
+      margin-bottom: 12px;
+    }
+
+    .project { transition: 0.3s; }
+
+    .project:hover {
+      transform: translateY(-5px);
+      border-color: #55d6be;
+    }
+
+    .status {
+      display: inline-block;
+      margin-top: 15px;
+      color: #55d6be;
+      font-size: 13px;
+    }
+
+    .contact p { color: #a9b7c9; }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #263449;
+      color: #8493a8;
+      font-size: 13px;
+    }
+
+    @media(max-width: 650px) {
+      header { flex-direction: column; gap: 15px; }
+      nav { flex-wrap: wrap; justify-content: center; }
+      .hero { padding: 75px 8%; }
+      section { padding: 55px 8%; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">FORTUNÉ AMOU</div>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#apropos">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="accueil">
+    <div class="tag">GÉNIE INFORMATIQUE · INNOVATION · TECHNOLOGIE</div>
+    <h1>Construire<br>le futur par la <span>technologie.</span></h1>
+    <p>
+      Je suis Fortuné Amou, étudiant en première année
+      de génie informatique au Bénin. Je m'intéresse
+      à la robotique, à l'intelligence artificielle,
+      à l'automatisation et à l'innovation industrielle.
+    </p>
+    <a href="#projets" class="btn">Découvrir mes projets</a>
+  </section>
+
+  <section id="apropos">
+    <h2 class="section-title">À <span>propos</span></h2>
+    <div class="about">
+      <p>
+        Mon ambition est de développer des compétences
+        techniques solides et de contribuer à la transformation
+        industrielle de l'Afrique.
+        <br><br>
+        Je m'intéresse particulièrement à la conception
+        de systèmes intelligents, à la fabrication numérique
+        et aux technologies qui répondent aux besoins
+        de notre environnement.
+      </p>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2 class="section-title">Domaines d'<span>intérêt</span></h2>
+    <div class="grid">
+      <div class="skill">
+        <h3>Informatique</h3>
+        <p>Programmation et développement logiciel.</p>
+      </div>
+      <div class="skill">
+        <h3>Robotique</h3>
+        <p>Robots, systèmes intelligents et automatisation.</p>
+      </div>
+      <div class="skill">
+        <h3>Intelligence artificielle</h3>
+        <p>Exploration et intégration de solutions IA.</p>
+      </div>
+      <div class="skill">
+        <h3>Conception 3D</h3>
+        <p>CAO, modélisation et fabrication numérique.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2 class="section-title">Mes <span>projets</span></h2>
+    <div class="grid">
+
+      <div class="project">
+        <h3>MIH</h3>
+        <p>
+          Projet de développement d'un écosystème
+          industriel africain fondé sur les technologies,
+          la robotique et l'automatisation.
+        </p>
+        <span class="status">En développement</span>
+      </div>
+
+      <div class="project">
+        <h3>CleanMIH</h3>
+        <p>
+          Application visant à analyser les déchets
+          et à identifier des possibilités de valorisation
+          grâce à l'intelligence artificielle.
+        </p>
+        <span class="status">En développement</span>
+      </div>
+
+      <div class="project">
+        <h3>Apprentissage technique</h3>
+        <p>
+          Exploration de la programmation, de la CAO,
+          des systèmes informatiques et de la robotique.
+        </p>
+        <span class="status">En apprentissage</span>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Entrons en <span>contact</span></h2>
+    <p>
+      Intéressé par les technologies, l'innovation
+      et les collaborations techniques ?
+    </p>
+    <a class="btn"
+       href="https://github.com/FortuneMIH08">
+       Mon GitHub
+    </a>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Fortuné Amou — Portfolio personnel.
+  Bénin.
+</footer>
+
+</body>
+</html>
